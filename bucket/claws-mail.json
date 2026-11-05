@@ -44,7 +44,8 @@
     ],
     "checkver": {
         "url": "https://www.claws-mail.org/win32/",
-        "regex": "claws-mail-([\\d.]+-\\d+)-64bit\\.exe"
+        "regex": "claws-mail-([\\d.]+-\\d+)-64bit\\.exe",
+        "reverse": true
     },
     "autoupdate": {
         "url": "https://www.claws-mail.org/win32/claws-mail-$version-64bit.exe"

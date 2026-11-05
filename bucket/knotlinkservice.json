@@ -21,7 +21,8 @@
     },
     "bin": "KnotLinkService.exe",
     "checkver": {
-        "url": "https://github.com/KnotLink-Protocol/KnotLinkService/releases",
+        "github": "https://github.com/KnotLink-Protocol/KnotLinkService",
+        "jsonpath": "$.assets[*].browser_download_url",
         "regex": "KnotLinkService-([\\d.]+)-windows-x86-Installer\\.exe"
     },
     "autoupdate": {

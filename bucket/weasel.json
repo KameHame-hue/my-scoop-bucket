@@ -20,7 +20,8 @@
         "script": "Invoke-ExternalCommand \"$dir\\uninstall.exe\" -ArgumentList '/S' -RunAs | Out-Null"
     },
     "checkver": {
-        "url": "https://github.com/rime/weasel/releases",
+        "github": "https://github.com/rime/weasel",
+        "jsonpath": "$.assets[*].browser_download_url",
         "regex": "/rime/weasel/releases/download/(?<head>[\\d.]+)/weasel-(?<version>[\\d.]+)-installer\\.exe"
     },
     "autoupdate": {
